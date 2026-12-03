@@ -1,0 +1,25 @@
+# Build-Ausgaben und Caches
+build/
+.gradle/
+.kotlin/
+.cxx/
+captures/
+/app/release/
+/app/debug/
+
+# Lokale Einstellungen und IDE
+local.properties
+.idea/
+*.iml
+.vscode/
+.DS_Store
+Thumbs.db
+
+# Signier-Keys und Passwörter – niemals ins Repo
+*.jks
+*.keystore
+*.p12
+*.pfx
+keystore.properties
+signing.properties
+*.keystore.properties

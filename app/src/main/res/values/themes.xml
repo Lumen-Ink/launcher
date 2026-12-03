@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="window">#FFFF6A2B</color>
+
+    <style name="Theme.Lumen" parent="android:Theme.Material.Light.NoActionBar">
+        <item name="android:windowBackground">@color/window</item>
+        <item name="android:statusBarColor">@android:color/transparent</item>
+        <item name="android:navigationBarColor">@android:color/transparent</item>
+        <item name="android:windowLightStatusBar">true</item>
+        <item name="android:windowShowWallpaper">false</item>
+    </style>
+
+    <!-- Teilen-Fenster: dunkler Grund, damit beim Öffnen nichts orange aufblitzt -->
+    <color name="night">#FF161616</color>
+    <style name="Theme.Lumen.Share" parent="Theme.Lumen">
+        <item name="android:windowBackground">@color/night</item>
+    </style>
+</resources>

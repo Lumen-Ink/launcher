@@ -1,0 +1,25 @@
+# Veröffentlicht beim Setzen eines Tags v* ein Release.
+# Die APK wird lokal gebaut und signiert (der Signier-Schlüssel liegt nicht bei GitHub) und liegt dafür
+# vorübergehend im Branch "release-staging" zusammen mit SHA256SUMS, title.txt und notes.md.
+name: Release
+on:
+  push:
+    tags: ["v*"]
+permissions:
+  contents: write
+jobs:
+  release:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: release-staging
+      - name: Prüfsummen prüfen
+        run: sha256sum --check --strict SHA256SUMS
+      - name: Release anlegen
+        env:
+          GH_TOKEN: ${{ github.token }}
+          TAG: ${{ github.ref_name }}
+        run: |
+          gh release create "$TAG" ./*.apk SHA256SUMS --repo "$GITHUB_REPOSITORY" --verify-tag \
+            --title "$(cat title.txt) $TAG (Vorabversion)" --notes-file notes.md --prerelease

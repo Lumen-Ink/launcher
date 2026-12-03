@@ -1,0 +1,19 @@
+# Startpfad des Launchers: ART kompiliert ihn vorab, statt ihn bei jedem Kaltstart zu interpretieren.
+HSPLapp/lumen/launcher/*;->**(**)**
+HSPLapp/lumen/launcher/data/**;->**(**)**
+HSPLapp/lumen/launcher/system/**;->**(**)**
+HSPLapp/lumen/launcher/ui/*;->**(**)**
+HSPLapp/lumen/launcher/ui/clock/**;->**(**)**
+HSPLapp/lumen/launcher/ui/components/**;->**(**)**
+HSPLapp/lumen/launcher/ui/control/**;->**(**)**
+HSPLapp/lumen/launcher/ui/stack/**;->**(**)**
+HSPLapp/lumen/launcher/ui/theme/**;->**(**)**
+Lapp/lumen/launcher/*;
+Lapp/lumen/launcher/data/**;
+Lapp/lumen/launcher/system/**;
+Lapp/lumen/launcher/ui/*;
+Lapp/lumen/launcher/ui/clock/**;
+Lapp/lumen/launcher/ui/components/**;
+Lapp/lumen/launcher/ui/control/**;
+Lapp/lumen/launcher/ui/stack/**;
+Lapp/lumen/launcher/ui/theme/**;

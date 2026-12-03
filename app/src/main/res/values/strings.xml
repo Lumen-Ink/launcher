@@ -1,0 +1,322 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Lumen Launcher</string>
+    <string name="share_label">LocalSend · Lumen</string>
+
+    <!-- Uhr-Bänder -->
+    <string name="mode_time">lumen · zeit</string>
+    <string name="mode_date">lumen · datum</string>
+    <string name="mode_battery">lumen · akku</string>
+    <string name="push_up">Zum Öffnen nach oben schieben</string>
+    <string name="network">Netzwerk</string>
+    <string name="connected">Verbunden</string>
+    <string name="connected_ip">Verbunden · %s</string>
+    <string name="offline">Offline</string>
+
+    <!-- Wetter -->
+    <string name="weather_enable">Wetter aktivieren</string>
+    <string name="weather_load">Wetter laden</string>
+    <string name="weather_loading">Lädt …</string>
+    <string name="weather_location_off">Standort ist aus – bitte einschalten</string>
+    <string name="weather_no_location">Standort gerade nicht verfügbar – später erneut tippen</string>
+    <string name="weather_network">Wetter konnte nicht geladen werden</string>
+    <string name="weather_permission_settings">Bitte Standort für Lumen in den App-Einstellungen erlauben</string>
+    <string name="alarms_unavailable">Keine Uhr-App gefunden</string>
+    <string name="w_clear">Klar</string>
+    <string name="w_partly">Heiter</string>
+    <string name="w_cloudy">Bewölkt</string>
+    <string name="w_fog">Nebel</string>
+    <string name="w_drizzle">Niesel</string>
+    <string name="w_rain">Regen</string>
+    <string name="w_snow">Schnee</string>
+    <string name="w_showers">Schauer</string>
+    <string name="w_storm">Gewitter</string>
+    <string name="no_alarm">Kein Wecker</string>
+    <string name="alarm_at">Wecker %s</string>
+
+    <!-- Stapel -->
+    <string name="search_hint">Apps oder Web durchsuchen</string>
+    <string name="web_search">Im Web suchen: „%s“</string>
+    <string name="results">Treffer</string>
+    <string name="slab_watch">Watch</string>
+    <string name="slab_talk">Talk</string>
+    <string name="slab_make">Make</string>
+    <string name="slab_play">Play</string>
+    <string name="slab_system">System</string>
+    <string name="apps_count">%d Apps</string>
+    <string name="local_time">Lokale Zeit</string>
+    <string name="battery_label">Akku</string>
+    <string name="next_alarm">Nächster Wecker</string>
+    <string name="recently_opened">Zuletzt geöffnet</string>
+    <string name="battery_level">Akku %d %%</string>
+
+    <!-- Steuerung -->
+    <string name="control">Steuerung</string>
+    <string name="wifi">WLAN</string>
+    <string name="airplane">Flugmodus</string>
+    <string name="dark">Dunkel</string>
+    <string name="mute">Lautlos</string>
+    <string name="brightness">Helligkeit</string>
+    <string name="volume">Lautstärke</string>
+    <string name="tap_to_allow">Erlauben</string>
+    <string name="now_playing">Läuft gerade</string>
+    <string name="nothing_playing">Nichts läuft</string>
+    <string name="media_connect">Tippen, um Medien zu verbinden</string>
+
+    <!-- Hotspot -->
+    <string name="hotspot">Hotspot</string>
+    <string name="hotspot_on">An</string>
+    <string name="hotspot_off">Aus</string>
+    <string name="hotspot_state_on">Eingeschaltet</string>
+    <string name="hotspot_state_off">Ausgeschaltet</string>
+    <string name="hotspot_state_failed">Hat nicht geklappt</string>
+    <string name="hotspot_state_unknown">Zustand unbekannt</string>
+    <string name="hotspot_starting">Wird eingeschaltet …</string>
+    <string name="hotspot_starting_hint">Das kann bis zu 15 Sekunden dauern</string>
+    <string name="hotspot_stopping">Wird ausgeschaltet …</string>
+    <string name="hotspot_needs_shizuku">Braucht Shizuku</string>
+    <string name="hotspot_setup">Shizuku einrichten</string>
+    <string name="hotspot_not_allowed">Gerät oder Vertrag erlaubt keinen Hotspot</string>
+    <string name="hotspot_failed">Hotspot konnte nicht geschaltet werden</string>
+    <string name="hotspot_network">Netz</string>
+    <string name="hotspot_reading">Lese Einstellungen …</string>
+    <string name="hotspot_read_failed">Einstellungen konnten nicht gelesen werden. Ist Shizuku noch aktiv?</string>
+    <string name="hotspot_name">Name</string>
+    <string name="hotspot_security">Sicherheit</string>
+    <string name="hotspot_band">Band</string>
+    <string name="hotspot_band_auto">Wählt Android</string>
+    <string name="hotspot_password">Passwort</string>
+    <string name="hotspot_password_failed">Passwort konnte nicht gelesen werden</string>
+    <string name="hotspot_share">Teilen</string>
+    <string name="hotspot_show">Passwort zeigen</string>
+    <string name="hotspot_hide">Passwort verbergen</string>
+    <string name="hotspot_share_text">Als Text teilen</string>
+    <string name="hotspot_qr">QR-Code</string>
+    <string name="hotspot_qr_hint">Mit der Kamera scannen zum Verbinden</string>
+    <string name="hotspot_qr_unavailable">Dieser Hotspot lässt sich nicht als QR-Code teilen</string>
+    <string name="hotspot_share_body">WLAN: %1$s\nPasswort: %2$s</string>
+    <string name="hotspot_share_open">WLAN: %1$s (offen, ohne Passwort)</string>
+    <string name="hotspot_manage">Verwalten</string>
+    <string name="hotspot_edit_name">Name ändern</string>
+    <string name="hotspot_edit_password">Passwort ändern</string>
+    <string name="hotspot_name_rule">1–32 Zeichen (Umlaute zählen doppelt)</string>
+    <string name="hotspot_password_rule">8–63 Zeichen, ohne Umlaute</string>
+    <string name="hotspot_save">Speichern</string>
+    <string name="hotspot_saved">Gespeichert</string>
+    <string name="hotspot_save_failed">Konnte nicht gespeichert werden</string>
+    <string name="hotspot_sec_open">Offen</string>
+    <string name="hotspot_sec_wpa2">WPA2</string>
+    <string name="hotspot_sec_wpa3">WPA3</string>
+    <string name="hotspot_sec_wpa3_transition">WPA2/WPA3</string>
+    <string name="hotspot_sec_owe">Offen, verschlüsselt (OWE)</string>
+    <string name="hotspot_sec_other">Andere</string>
+
+    <!-- Routinen: Liste -->
+    <string name="routines">Routinen</string>
+    <string name="routines_subtitle">Wenn das passiert, dann mach das</string>
+    <string name="routines_loading">Lädt …</string>
+    <string name="routines_templates">Vorlagen</string>
+    <string name="routines_need_shizuku">Manche Routinen schalten Systemeinstellungen. Dafür muss Shizuku laufen.</string>
+    <string name="routine_add">Routine hinzufügen</string>
+    <string name="routine_on">An</string>
+    <string name="routine_off">Aus</string>
+    <string name="routine_only">nur %1$s</string>
+    <string name="routine_tpl_night">Nachts Ruhe</string>
+    <string name="routine_tpl_morning">Morgens Ruhe aus</string>
+    <string name="routine_tpl_charge">Beim Laden dunkel</string>
+    <string name="routine_tpl_alarm">Morgens Wecker</string>
+
+    <!-- Routinen: Editor -->
+    <string name="routine_new">Neue Routine</string>
+    <string name="routine_edit">Routine bearbeiten</string>
+    <string name="routine_name_hint">Name (optional)</string>
+    <string name="routine_when">Wenn</string>
+    <string name="routine_only_if">Nur wenn</string>
+    <string name="routine_then">Dann</string>
+    <string name="routine_save">Speichern</string>
+    <string name="routine_discard_question">Änderungen verwerfen?</string>
+    <string name="routine_discard">Verwerfen</string>
+    <string name="routine_keep_editing">Weiter bearbeiten</string>
+    <string name="routine_test">Jetzt testen</string>
+    <string name="routine_testing">Läuft …</string>
+    <string name="routine_test_save_first">Testen nach dem Speichern</string>
+    <string name="routine_needs_shizuku">Schalter wie WLAN oder Hotspot brauchen Shizuku. Ohne Shizuku läuft diese Routine nicht.</string>
+    <string name="routine_shizuku_setup">Shizuku einrichten</string>
+    <string name="routine_hour">Stunde</string>
+    <string name="routine_minute">Minute</string>
+    <string name="routine_percent">Prozent</string>
+    <string name="routine_from">Von</string>
+    <string name="routine_to">Bis</string>
+    <string name="routine_below">Unter</string>
+    <string name="routine_at_least">Mindestens</string>
+    <string name="routine_wifi_any">Jedes WLAN</string>
+    <string name="routine_wifi_name_hint">Oder Name des WLANs eingeben</string>
+    <string name="routine_bt_any">Jedes Gerät</string>
+    <string name="routine_bt_none">Keine gekoppelten Geräte gefunden. Ist Bluetooth an und der Zugriff erlaubt?</string>
+    <string name="routine_bt_permission">Braucht die Bluetooth-Berechtigung für Lumen</string>
+    <string name="routine_wifi_named_shizuku">Für ein bestimmtes WLAN liest Lumen den Namen über Shizuku</string>
+    <string name="routine_wifi_named_no_shizuku">Ein bestimmtes WLAN erkennt Lumen nur mit Shizuku – gerade läuft es nicht</string>
+    <string name="routine_needs_launcher">Klappt im Hintergrund nur, wenn Lumen der Standard-Launcher ist</string>
+    <string name="routine_app_search">App suchen</string>
+    <string name="routine_app_none">Keine App gefunden</string>
+    <string name="routine_alarm_label_hint">Bezeichnung (optional)</string>
+    <string name="routine_k_time">Uhrzeit</string>
+    <string name="routine_k_charge_on">Laden beginnt</string>
+    <string name="routine_k_charge_off">Laden endet</string>
+    <string name="routine_k_battery">Akku niedrig</string>
+    <string name="routine_k_wifi_on">WLAN verbunden</string>
+    <string name="routine_k_wifi_off">WLAN getrennt</string>
+    <string name="routine_k_bt">Bluetooth verbunden</string>
+    <string name="routine_ck_window">Zeitraum</string>
+    <string name="routine_ck_days">Wochentage</string>
+    <string name="routine_ck_battery">Akku</string>
+    <string name="routine_ck_charging">Laden</string>
+    <string name="routine_ck_wifi">WLAN</string>
+    <string name="routine_ak_switch">Schalter</string>
+    <string name="routine_ak_volume">Medienlautstärke</string>
+    <string name="routine_ak_app">App öffnen</string>
+    <string name="routine_ak_alarm">Wecker stellen</string>
+
+    <!-- Routinen: Beschreibungen -->
+    <string name="routine_days_every">täglich</string>
+    <string name="routine_days_workdays">werktags</string>
+    <string name="routine_days_weekend">am Wochenende</string>
+    <string name="routine_t_time">Um %1$s · %2$s</string>
+    <string name="routine_t_charge_on">Wenn das Laden beginnt</string>
+    <string name="routine_t_charge_off">Wenn das Laden endet</string>
+    <string name="routine_t_battery">Wenn der Akku unter %1$d %% fällt</string>
+    <string name="routine_t_wifi_on">Wenn ein WLAN verbunden ist</string>
+    <string name="routine_t_wifi_on_named">Wenn WLAN „%1$s“ verbunden ist</string>
+    <string name="routine_t_wifi_off">Wenn das WLAN getrennt wird</string>
+    <string name="routine_t_wifi_off_named">Wenn WLAN „%1$s“ getrennt wird</string>
+    <string name="routine_t_bt">Wenn ein Bluetooth-Gerät verbunden ist</string>
+    <string name="routine_t_bt_named">Wenn „%1$s“ verbunden ist</string>
+    <string name="routine_c_window">%1$s–%2$s</string>
+    <string name="routine_c_battery_below">Akku unter %1$d %%</string>
+    <string name="routine_c_battery_min">Akku ab %1$d %%</string>
+    <string name="routine_c_charging">beim Laden</string>
+    <string name="routine_c_not_charging">ohne Laden</string>
+    <string name="routine_c_wifi">mit WLAN</string>
+    <string name="routine_c_no_wifi">ohne WLAN</string>
+    <string name="routine_s_wifi">WLAN</string>
+    <string name="routine_s_bluetooth">Bluetooth</string>
+    <string name="routine_s_data">Mobile Daten</string>
+    <string name="routine_s_dark">Dunkelmodus</string>
+    <string name="routine_s_dnd">Nicht stören</string>
+    <string name="routine_s_hotspot">Hotspot</string>
+    <string name="routine_a_on">%1$s an</string>
+    <string name="routine_a_off">%1$s aus</string>
+    <string name="routine_a_volume">Medienlautstärke %1$d %%</string>
+    <string name="routine_a_open">%1$s öffnen</string>
+    <string name="routine_a_alarm">Wecker %1$s</string>
+    <string name="routine_r_last">Zuletzt %1$s: %2$s</string>
+    <string name="routine_r_ok">ausgeführt</string>
+    <string name="routine_r_no_shizuku">Shizuku lief nicht</string>
+    <string name="routine_r_app_missing">App fehlt</string>
+    <string name="routine_r_conditions">Bedingung nicht erfüllt</string>
+    <string name="routine_r_failed">fehlgeschlagen</string>
+    <string name="routine_r_not_launcher">ging nicht – Lumen ist nicht Standard-Launcher</string>
+    <string name="routine_p_no_actions">Mindestens eine Aktion hinzufügen</string>
+    <string name="routine_p_time">Eine Uhrzeit ist ungültig</string>
+    <string name="routine_p_percent">Ein Prozentwert ist ungültig</string>
+    <string name="routine_p_days">Mindestens einen Wochentag wählen</string>
+    <string name="routine_p_itself">Sie schaltet, was sie auslöst – das könnte sich endlos wiederholen</string>
+
+    <!-- Mitteilungen beantworten -->
+    <string name="note_reply_hint">Antworten …</string>
+    <string name="note_sent">Gesendet</string>
+    <string name="note_done">Ausgeführt</string>
+    <string name="note_gone">Mitteilung ist nicht mehr da</string>
+    <string name="note_changed">Knöpfe haben sich geändert – bitte neu wählen</string>
+    <string name="note_text_required">Bitte Text eingeben oder Vorschlag wählen</string>
+    <string name="note_failed">Hat nicht geklappt</string>
+
+    <!-- Suche: weitere Treffer -->
+    <string name="find_note">Notiz</string>
+    <string name="find_task">Offene Aufgabe</string>
+    <string name="find_task_done">Erledigte Aufgabe</string>
+    <string name="find_g_notes">Notizen</string>
+    <string name="find_g_tasks">Aufgaben</string>
+    <string name="find_g_events">Termine</string>
+    <string name="find_lumen">Lumen</string>
+    <string name="find_android">Android-Einstellungen</string>
+    <string name="find_themes">Themes</string>
+    <string name="find_themes_k">Farben Design Saison Weihnachten Einstellungen</string>
+    <string name="find_wallpaper">Hintergrundbild</string>
+    <string name="find_wallpaper_k">Wallpaper Motiv Einstellungen</string>
+    <string name="find_display">Anzeige</string>
+    <string name="find_display_k">Darstellung dunkel hell Icons Uhrzeit Datum Format Schnee Einstellungen</string>
+    <string name="find_features">Funktionen</string>
+    <string name="find_features_k">Extras Gesten ein ausschalten versteckte Apps Einstellungen</string>
+    <string name="find_system">Lumen-System</string>
+    <string name="find_system_k">Zugriffe Berechtigungen Shizuku Statusleiste Mitteilungen Standard-Launcher Entwickler Einstellungen</string>
+    <string name="find_a_wifi">WLAN</string>
+    <string name="find_a_wifi_k">wifi Internet Netzwerk Einstellungen</string>
+    <string name="find_a_bluetooth">Bluetooth</string>
+    <string name="find_a_bluetooth_k">Kopfhörer Geräte koppeln Einstellungen</string>
+    <string name="find_a_data">Datennutzung</string>
+    <string name="find_a_data_k">mobile Daten Verbrauch Mobilfunk Einstellungen</string>
+    <string name="find_a_airplane">Flugmodus</string>
+    <string name="find_a_airplane_k">Flugzeug Einstellungen</string>
+    <string name="find_a_battery">Akku</string>
+    <string name="find_a_battery_k">Batterie Verbrauch Strom Einstellungen</string>
+    <string name="find_a_saver">Energiesparmodus</string>
+    <string name="find_a_saver_k">Akku sparen Einstellungen</string>
+    <string name="find_a_display">Display</string>
+    <string name="find_a_display_k">Bildschirm Helligkeit Anzeige Schriftgröße Einstellungen</string>
+    <string name="find_a_dream">Bildschirmschoner</string>
+    <string name="find_a_dream_k">Standby Daydream Einstellungen</string>
+    <string name="find_a_sound">Ton</string>
+    <string name="find_a_sound_k">Lautstärke Klingelton Vibration Audio Einstellungen</string>
+    <string name="find_a_apps">Apps</string>
+    <string name="find_a_apps_k">Anwendungen installiert Einstellungen</string>
+    <string name="find_a_storage">Speicher</string>
+    <string name="find_a_storage_k">Speicherplatz belegt Einstellungen</string>
+    <string name="find_a_location">Standort</string>
+    <string name="find_a_location_k">GPS Ortung Einstellungen</string>
+    <string name="find_a_date">Datum und Uhrzeit</string>
+    <string name="find_a_date_k">Zeit Zeitzone Einstellungen</string>
+    <string name="find_a_language">Sprache</string>
+    <string name="find_a_language_k">Region Einstellungen</string>
+    <string name="find_a_keyboard">Tastatur</string>
+    <string name="find_a_keyboard_k">Eingabe Bildschirmtastatur Einstellungen</string>
+    <string name="find_a_security">Sicherheit</string>
+    <string name="find_a_security_k">Sperre Passwort Fingerabdruck Einstellungen</string>
+    <string name="find_a_accessibility">Bedienungshilfen</string>
+    <string name="find_a_accessibility_k">Barrierefreiheit Einstellungen</string>
+    <string name="find_a_nfc">NFC</string>
+    <string name="find_a_nfc_k">kontaktlos bezahlen Einstellungen</string>
+    <string name="find_a_vpn">VPN</string>
+    <string name="find_a_vpn_k">Tunnel Einstellungen</string>
+    <string name="find_a_about">Über das Telefon</string>
+    <string name="find_a_about_k">Geräteinfo Android-Version Einstellungen</string>
+
+    <!-- Einstellungen -->
+    <string name="settings">Einstellungen</string>
+    <string name="appearance">Darstellung</string>
+    <string name="dark_mode">Dunkel</string>
+    <string name="light_mode">Hell</string>
+    <string name="icons">Icons</string>
+    <string name="icons_line">Linien</string>
+    <string name="icons_color">Original</string>
+    <string name="default_launcher">Als Standard-Launcher festlegen</string>
+    <string name="location_access">Wetter-Standort</string>
+    <string name="media_access">Medien-Zugriff</string>
+    <string name="granted">Erlaubt</string>
+
+    <!-- Kontextmenü -->
+    <string name="move_to">Verschieben nach</string>
+    <string name="app_info">App-Info</string>
+    <string name="uninstall">Deinstallieren</string>
+    <string name="launch_failed">App konnte nicht gestartet werden</string>
+
+    <!-- Ruhebildschirm -->
+    <string name="dream_title">Lumen-Ruhebildschirm</string>
+    <string name="dream_hint">Einmal in Android unter „Bildschirmschoner“ auswählen. Er läuft dann beim Laden, nachts nur als dunkle Uhr.</string>
+    <string name="dream_next_alarm">Wecker %1$s</string>
+
+    <!-- Lizenzen und Quellenangaben -->
+    <string name="licenses">Lizenzen</string>
+    <string name="share_debug_log">Debug-Log teilen</string>
+    <string name="weather_credit">Wetterdaten: Open-Meteo.com (CC BY 4.0)</string>
+</resources>

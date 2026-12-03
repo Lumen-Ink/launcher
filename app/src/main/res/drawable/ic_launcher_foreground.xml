@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <!-- Outline-Kachel wie im App-Stapel -->
+    <path
+        android:fillColor="#00000000"
+        android:pathData="M40,36h28a8,8 0 0 1 8,8v20a8,8 0 0 1 -8,8h-28a8,8 0 0 1 -8,-8v-20a8,8 0 0 1 8,-8z"
+        android:strokeWidth="3.5"
+        android:strokeColor="#FF111111" />
+    <path
+        android:fillColor="#FF111111"
+        android:pathData="M39,62h14v4h-14z" />
+    <path
+        android:fillColor="#FF111111"
+        android:pathData="M39,43h8v8h-8z" />
+</vector>

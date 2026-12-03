@@ -1,0 +1,4 @@
+# Startskripte des Gradle-Wrappers: Zeilenenden fest, sonst starten sie auf dem jeweils anderen System nicht
+gradlew text eol=lf
+*.bat text eol=crlf
+*.jar binary
